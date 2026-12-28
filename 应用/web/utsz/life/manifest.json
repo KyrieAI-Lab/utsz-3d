@@ -1,0 +1,614 @@
+{
+  "asset": "Campus Life",
+  "license": "CC0-1.0",
+  "reference": "https://creativecommons.org/publicdomain/zero/1.0/",
+  "people": [
+    {
+      "model": "business-woman",
+      "source": "https://grab3d.com/models/characters/business-woman/",
+      "download": "https://grab3d.com/dl/business-woman-rigged/business-woman-rigged.glb",
+      "original": "business-woman-rigged.glb",
+      "sha256": "56b7f7e3917760cb7b86aa8ef4011940431fd8d379264472955f47b45d2cff0a",
+      "description": {
+        "license": "CC0-1.0",
+        "source": "grab3d.com",
+        "generator": "Created by grab3d",
+        "created": "2026-11-30",
+        "variant": "download",
+        "dimensions_m": "0.970 x 0.292 x 1.700",
+        "triangles": 300000,
+        "notes": "rigged business woman (Meshy auto-rig, 24 humanoid bones) with two animation clips: walk, run"
+      },
+      "bones": 24,
+      "animations": [
+        "run",
+        "walk"
+      ],
+      "runtime": [
+        "business-woman-near.glb",
+        "business-woman-mid.bin.gz"
+      ]
+    },
+    {
+      "model": "businessman",
+      "source": "https://grab3d.com/models/characters/businessman/",
+      "download": "https://grab3d.com/dl/businessman-rigged/businessman-rigged.glb",
+      "original": "businessman-rigged.glb",
+      "sha256": "f50a22d464f1a5a4d72422d5db5edd82b6f709c59d94789fc560e31c1bdff19b",
+      "description": {
+        "license": "CC0-1.0",
+        "source": "grab3d.com",
+        "generator": "Created by grab3d",
+        "created": "2026-09-28",
+        "variant": "download",
+        "dimensions_m": "1.060 x 0.349 x 1.800",
+        "triangles": 233099,
+        "notes": "rigged businessman (Meshy auto-rig, 24 humanoid bones) with two animation clips: walk, run"
+      },
+      "bones": 24,
+      "animations": [
+        "run",
+        "walk"
+      ],
+      "runtime": [
+        "businessman-near.glb",
+        "businessman-mid.bin.gz"
+      ]
+    },
+    {
+      "model": "chef-woman",
+      "source": "https://grab3d.com/models/characters/chef-woman/",
+      "download": "https://grab3d.com/dl/chef-woman-rigged/chef-woman-rigged.glb",
+      "original": "chef-woman-rigged.glb",
+      "sha256": "e3ddd591521f15f6f3ab4c131176ba1a956e6f13a6914b6a85f9bc44a98a1b08",
+      "description": {
+        "license": "CC0-1.0",
+        "source": "grab3d.com",
+        "generator": "Created by grab3d",
+        "created": "2026-11-17",
+        "variant": "download",
+        "dimensions_m": "0.933 x 0.377 x 1.750",
+        "triangles": 299428,
+        "notes": "rigged chef woman (Meshy auto-rig, 24 humanoid bones) with two animation clips: walk, run"
+      },
+      "bones": 24,
+      "animations": [
+        "run",
+        "walk"
+      ],
+      "runtime": [
+        "chef-woman-near.glb",
+        "chef-woman-mid.bin.gz"
+      ]
+    },
+    {
+      "model": "female-athlete",
+      "source": "https://grab3d.com/models/characters/female-athlete/",
+      "download": "https://grab3d.com/dl/female-athlete-rigged/female-athlete-rigged.glb",
+      "original": "female-athlete-rigged.glb",
+      "sha256": "c40e86e7e3566990b46472e231b21eb5e10581a1491fc453b49f062c45c332f6",
+      "description": {
+        "license": "CC0-1.0",
+        "source": "grab3d.com",
+        "generator": "Created by grab3d",
+        "created": "2026-11-17",
+        "variant": "download",
+        "dimensions_m": "0.957 x 0.372 x 1.720",
+        "triangles": 300000,
+        "notes": "rigged female athlete (Meshy auto-rig, 24 humanoid bones) with two animation clips: walk, run"
+      },
+      "bones": 24,
+      "animations": [
+        "run",
+        "walk"
+      ],
+      "runtime": [
+        "female-athlete-near.glb",
+        "female-athlete-mid.bin.gz"
+      ]
+    },
+    {
+      "model": "guitarist",
+      "source": "https://grab3d.com/models/characters/guitarist/",
+      "download": "https://grab3d.com/dl/guitarist-rigged/guitarist-rigged.glb",
+      "original": "guitarist-rigged.glb",
+      "sha256": "da08615c9870bcf786c9d1db357faa2c646e0f3a469a01a01830cefd3a15778f",
+      "description": {
+        "license": "CC0-1.0",
+        "source": "grab3d.com",
+        "generator": "Created by grab3d",
+        "created": "2026-12-02",
+        "variant": "download",
+        "dimensions_m": "1.338 x 0.429 x 1.800",
+        "triangles": 300000,
+        "notes": "rigged guitarist (Meshy auto-rig, 24 humanoid bones) with two animation clips: walk, run"
+      },
+      "bones": 24,
+      "animations": [
+        "run",
+        "walk"
+      ],
+      "runtime": [
+        "guitarist-near.glb",
+        "guitarist-mid.bin.gz"
+      ]
+    },
+    {
+      "model": "hiker",
+      "source": "https://grab3d.com/models/characters/hiker/",
+      "download": "https://grab3d.com/dl/hiker-rigged/hiker-rigged.glb",
+      "original": "hiker-rigged.glb",
+      "sha256": "1235034c1d7224aeba9a51fe528bf80a19cd37ba67a8897a4a07d8781b96fbb1",
+      "description": {
+        "license": "CC0-1.0",
+        "source": "grab3d.com",
+        "generator": "Created by grab3d",
+        "created": "2026-11-30",
+        "variant": "download",
+        "dimensions_m": "1.138 x 0.579 x 1.800",
+        "triangles": 300000,
+        "notes": "rigged hiker (Meshy auto-rig, 24 humanoid bones) with two animation clips: walk, run"
+      },
+      "bones": 24,
+      "animations": [
+        "run",
+        "walk"
+      ],
+      "runtime": [
+        "hiker-near.glb",
+        "hiker-mid.bin.gz"
+      ]
+    },
+    {
+      "model": "hoodie-teen",
+      "source": "https://grab3d.com/models/characters/hoodie-teen/",
+      "download": "https://grab3d.com/dl/hoodie-teen-rigged/hoodie-teen-rigged.glb",
+      "original": "hoodie-teen-rigged.glb",
+      "sha256": "19a4e86810479ce1586b8447b97f8de2186341534795b22305e904c70e2527f9",
+      "description": {
+        "license": "CC0-1.0",
+        "source": "grab3d.com",
+        "generator": "Created by grab3d",
+        "created": "2026-11-16",
+        "variant": "download",
+        "dimensions_m": "0.988 x 0.559 x 1.700",
+        "triangles": 300000,
+        "notes": "rigged hoodie teen (Meshy auto-rig, 24 humanoid bones) with two animation clips: walk, run"
+      },
+      "bones": 24,
+      "animations": [
+        "run",
+        "walk"
+      ],
+      "runtime": [
+        "hoodie-teen-near.glb",
+        "hoodie-teen-mid.bin.gz"
+      ]
+    },
+    {
+      "model": "man-in-t-shirt",
+      "source": "https://grab3d.com/models/characters/man-in-t-shirt/",
+      "download": "https://grab3d.com/dl/man-in-t-shirt-rigged/man-in-t-shirt-rigged.glb",
+      "original": "man-in-t-shirt-rigged.glb",
+      "sha256": "fd28741177f5dda9942aa444b3035d11d07d80f7b70044445ececb1586d98d5f",
+      "description": {
+        "license": "CC0-1.0",
+        "source": "grab3d.com",
+        "generator": "Created by grab3d",
+        "created": "2026-11-30",
+        "variant": "download",
+        "dimensions_m": "1.094 x 0.347 x 1.780",
+        "triangles": 300000,
+        "notes": "rigged man in t shirt (Meshy auto-rig, 24 humanoid bones) with two animation clips: walk, run"
+      },
+      "bones": 24,
+      "animations": [
+        "run",
+        "walk"
+      ],
+      "runtime": [
+        "man-in-t-shirt-near.glb",
+        "man-in-t-shirt-mid.bin.gz"
+      ]
+    },
+    {
+      "model": "man",
+      "source": "https://grab3d.com/models/characters/man/",
+      "download": "https://grab3d.com/dl/man-rigged/man-rigged.glb",
+      "original": "man-rigged.glb",
+      "sha256": "c41f2bfc62b03a8dd8fbae37d201d4c73bba3806678984c6895f59a7cbf22c4f",
+      "description": {
+        "license": "CC0-1.0",
+        "source": "grab3d.com",
+        "generator": "Created by grab3d",
+        "created": "2026-09-28",
+        "variant": "download",
+        "dimensions_m": "1.152 x 0.356 x 1.800",
+        "triangles": 244257,
+        "notes": "rigged man (Meshy auto-rig with 24 humanoid bones, plus 30 finger bones added in Blender, 54 bones in total, relaxed hand pose) with two animation clips: walk, run"
+      },
+      "bones": 54,
+      "animations": [
+        "walk",
+        "run"
+      ],
+      "runtime": [
+        "man-near.glb",
+        "man-mid.bin.gz"
+      ]
+    },
+    {
+      "model": "scientist",
+      "source": "https://grab3d.com/models/characters/scientist/",
+      "download": "https://grab3d.com/dl/scientist-rigged/scientist-rigged.glb",
+      "original": "scientist-rigged.glb",
+      "sha256": "ceea4cd10d6a58f397f38db3a8417c581ad1e7beae0634777c8de7a81c2f68d6",
+      "description": {
+        "license": "CC0-1.0",
+        "source": "grab3d.com",
+        "generator": "Created by grab3d",
+        "created": "2026-11-17",
+        "variant": "download",
+        "dimensions_m": "0.996 x 0.308 x 1.650",
+        "triangles": 300000,
+        "notes": "rigged scientist (Meshy auto-rig, 24 humanoid bones) with two animation clips: walk, run"
+      },
+      "bones": 24,
+      "animations": [
+        "run",
+        "walk"
+      ],
+      "runtime": [
+        "scientist-near.glb",
+        "scientist-mid.bin.gz"
+      ]
+    },
+    {
+      "model": "teacher",
+      "source": "https://grab3d.com/models/characters/teacher/",
+      "download": "https://grab3d.com/dl/teacher-rigged/teacher-rigged.glb",
+      "original": "teacher-rigged.glb",
+      "sha256": "c4af74d248629be783bd3a28500f4ac693cbfbe1e71934dbbb6805d564bf772a",
+      "description": {
+        "license": "CC0-1.0",
+        "source": "grab3d.com",
+        "generator": "Created by grab3d",
+        "created": "2026-11-30",
+        "variant": "download",
+        "dimensions_m": "1.164 x 0.421 x 1.780",
+        "triangles": 300000,
+        "notes": "rigged teacher (Meshy auto-rig, 24 humanoid bones) with two animation clips: walk, run"
+      },
+      "bones": 24,
+      "animations": [
+        "run",
+        "walk"
+      ],
+      "runtime": [
+        "teacher-near.glb",
+        "teacher-mid.bin.gz"
+      ]
+    },
+    {
+      "model": "teen-character",
+      "source": "https://grab3d.com/models/characters/teen-character/",
+      "download": "https://grab3d.com/dl/teen-character-rigged/teen-character-rigged.glb",
+      "original": "teen-character-rigged.glb",
+      "sha256": "8609b3751ba6a9fb222a9832c1b94a0810eb20fbfaa26345e65faaeb3cb2032e",
+      "description": {
+        "license": "CC0-1.0",
+        "source": "grab3d.com",
+        "generator": "Created by grab3d",
+        "created": "2026-10-29",
+        "variant": "download",
+        "dimensions_m": "1.033 x 0.310 x 1.650",
+        "triangles": 300000,
+        "notes": "rigged teen character (Meshy auto-rig, 24 humanoid bones) with two animation clips: walk, run"
+      },
+      "bones": 24,
+      "animations": [
+        "run",
+        "walk"
+      ],
+      "runtime": [
+        "teen-character-near.glb",
+        "teen-character-mid.bin.gz"
+      ]
+    },
+    {
+      "model": "teen-girl",
+      "source": "https://grab3d.com/models/characters/teen-girl/",
+      "download": "https://grab3d.com/dl/teen-girl-rigged/teen-girl-rigged.glb",
+      "original": "teen-girl-rigged.glb",
+      "sha256": "c449ec257223834990d05b68ee30b79850d76b1552aff449cfa5970e2d4998bb",
+      "description": {
+        "license": "CC0-1.0",
+        "source": "grab3d.com",
+        "generator": "Created by grab3d",
+        "created": "2026-11-30",
+        "variant": "download",
+        "dimensions_m": "0.921 x 0.407 x 1.600",
+        "triangles": 300000,
+        "notes": "rigged teen girl (Meshy auto-rig, 24 humanoid bones) with two animation clips: walk, run"
+      },
+      "bones": 24,
+      "animations": [
+        "run",
+        "walk"
+      ],
+      "runtime": [
+        "teen-girl-near.glb",
+        "teen-girl-mid.bin.gz"
+      ]
+    },
+    {
+      "model": "woman-in-sweater",
+      "source": "https://grab3d.com/models/characters/woman-in-sweater/",
+      "download": "https://grab3d.com/dl/woman-in-sweater-rigged/woman-in-sweater-rigged.glb",
+      "original": "woman-in-sweater-rigged.glb",
+      "sha256": "6241e2c7e4cd75aa4f303919b1fe78407bb5d30baa2f6b874f6fb9054420dc83",
+      "description": {
+        "license": "CC0-1.0",
+        "source": "grab3d.com",
+        "generator": "Created by grab3d",
+        "created": "2026-11-30",
+        "variant": "download",
+        "dimensions_m": "0.899 x 0.353 x 1.650",
+        "triangles": 299999,
+        "notes": "rigged woman in sweater (Meshy auto-rig, 24 humanoid bones) with two animation clips: walk, run"
+      },
+      "bones": 24,
+      "animations": [
+        "run",
+        "walk"
+      ],
+      "runtime": [
+        "woman-in-sweater-near.glb",
+        "woman-in-sweater-mid.bin.gz"
+      ]
+    },
+    {
+      "model": "woman",
+      "source": "https://grab3d.com/models/characters/woman/",
+      "download": "https://grab3d.com/dl/woman-rigged/woman-rigged.glb",
+      "original": "woman-rigged.glb",
+      "sha256": "a9f2bcf774e3e9d19416c99c68a6d73041b17808def97fddf72c50d71a8b2b8c",
+      "description": {
+        "license": "CC0-1.0",
+        "source": "grab3d.com",
+        "generator": "Created by grab3d",
+        "created": "2026-09-28",
+        "variant": "download",
+        "dimensions_m": "0.905 x 0.368 x 1.700",
+        "triangles": 242433,
+        "notes": "rigged woman (Meshy auto-rig with 24 humanoid bones, plus 30 finger bones added in Blender, 54 bones in total, relaxed hand pose) with two animation clips: walk, run"
+      },
+      "bones": 54,
+      "animations": [
+        "walk",
+        "run"
+      ],
+      "runtime": [
+        "woman-near.glb",
+        "woman-mid.bin.gz"
+      ]
+    }
+  ],
+  "package": {
+    "main": "../life.js",
+    "three": "../vendor/LICENSE",
+    "files": [
+      {
+        "name": "actors.js",
+        "bytes": 16330,
+        "sha256": "1ecff577d1cbc29c4b5a6f6e1338e270ae7365e5a58fc36c4cedc7117c38706a"
+      },
+      {
+        "name": "BufferGeometryUtils.js",
+        "bytes": 31778,
+        "sha256": "a163e48319d28d14a4addbbfb4684a73d5c4c47a14266c8be761474e796b684e"
+      },
+      {
+        "name": "business-woman-mid.bin.gz",
+        "bytes": 170126,
+        "sha256": "2243d83bb03acfb3f89061dceffd35a0be31d8f76b4fec9fc7c7b174f169300a"
+      },
+      {
+        "name": "business-woman-near.glb",
+        "bytes": 2565516,
+        "sha256": "9ecb1ee3100a287984713456a039a33f2a62cd9c76499583848f30263eb3b3f6"
+      },
+      {
+        "name": "businessman-mid.bin.gz",
+        "bytes": 175108,
+        "sha256": "8a2050e47b8d20f15a21e7a02b07a028c294341643bceed555082968abde47df"
+      },
+      {
+        "name": "businessman-near.glb",
+        "bytes": 2339320,
+        "sha256": "3fda301dd1b4442d8dbc0cb8b53d5ed08c399f39002b320f8703a3a9656d3191"
+      },
+      {
+        "name": "cast.js",
+        "bytes": 8519,
+        "sha256": "ef4b4f2fa2d11ddcf140fb62636115070d81f3d98ec574cb252797a6c20e90bd"
+      },
+      {
+        "name": "chef-woman-mid.bin.gz",
+        "bytes": 144381,
+        "sha256": "565a26017782b32c5e299ab652a209df0386dc3ab74c74b54d66a9269a79527d"
+      },
+      {
+        "name": "chef-woman-near.glb",
+        "bytes": 2127816,
+        "sha256": "9927aabd4c2185cbd8c88b1c47b921e29d646438538df7b4dce586c7d6c69a53"
+      },
+      {
+        "name": "coachwork.js",
+        "bytes": 17504,
+        "sha256": "5b9eedc60d2719042b31ec3c7d53e8842837c3ae3a7cb49e226d746cbc15fd02"
+      },
+      {
+        "name": "CREDITS.txt",
+        "bytes": 1573,
+        "sha256": "21944da8f44850e0dd33e0760ef4c85bd9033901ff11cf209e15c60e8ffaff56"
+      },
+      {
+        "name": "electric44.js",
+        "bytes": 20001,
+        "sha256": "54c51cf50978f3f5f95eb5799f433c3e5afbb843c7823e218cba523fde1a5001"
+      },
+      {
+        "name": "female-athlete-mid.bin.gz",
+        "bytes": 160184,
+        "sha256": "6ae988842a4a174086702cc8bbfb33950cf88d9f417020f56bce59bab19ba5d5"
+      },
+      {
+        "name": "female-athlete-near.glb",
+        "bytes": 2054472,
+        "sha256": "dd7b8fdb9faa886a7a3646bc852a3e69300e0edf1f40d3342054bc721a3ef2f5"
+      },
+      {
+        "name": "fleet.js",
+        "bytes": 5353,
+        "sha256": "25623ea1a308235e380372310675d373052ed2a72fb20bb41040e265e29eb804"
+      },
+      {
+        "name": "GLTFLoader.js",
+        "bytes": 110577,
+        "sha256": "0ac90e984732e26e5a1a4dd3105e5a97400e964daed6858582391b49f0d398bd"
+      },
+      {
+        "name": "guitarist-mid.bin.gz",
+        "bytes": 212377,
+        "sha256": "3f0fcd43133da7d1ad01e38cc3c83b5c04f765ca2c9e8066c96fbc384f6d8930"
+      },
+      {
+        "name": "guitarist-near.glb",
+        "bytes": 3037004,
+        "sha256": "5ed5250083f38b8cc520b7a6e50e470b25325d680a0c56754d3f40910a64cb3f"
+      },
+      {
+        "name": "hiker-mid.bin.gz",
+        "bytes": 256038,
+        "sha256": "fd2550a7c875656a80d8b8b74b61a03d2b155d578fa1d397344176510054c61f"
+      },
+      {
+        "name": "hiker-near.glb",
+        "bytes": 3057792,
+        "sha256": "47d6175a56b6cc113075486255c3092c4db49a74d762408e6290bac201b0dcc4"
+      },
+      {
+        "name": "hoodie-teen-mid.bin.gz",
+        "bytes": 188151,
+        "sha256": "18f353a3184de8d2d5a657e29408eac2181cfbdf0567ee347d66c3c5b0b805bd"
+      },
+      {
+        "name": "hoodie-teen-near.glb",
+        "bytes": 2550132,
+        "sha256": "726f2ba8d8c20ccbd903b522eb33c210ccb8a8f902eea86aed4a73d8ad8c0748"
+      },
+      {
+        "name": "lanes.js",
+        "bytes": 130455,
+        "sha256": "90433e3228574a0b202b2460ae2204c69f7e1963545f8b8e837d3b36fe3a9a37"
+      },
+      {
+        "name": "man-in-t-shirt-mid.bin.gz",
+        "bytes": 154510,
+        "sha256": "f28a5577eff65fed75e820d9131dceeeb78bba97cc3de835544f347132000d2c"
+      },
+      {
+        "name": "man-in-t-shirt-near.glb",
+        "bytes": 2301568,
+        "sha256": "bc07681a1869e2223a650e46efd0817ee93d77068c00886632ceca8056f4fb70"
+      },
+      {
+        "name": "man-mid.bin.gz",
+        "bytes": 162551,
+        "sha256": "a9b3e9484040f0b51b59853f79b6c8ce6df280193e08896200870cc5b5bd8f99"
+      },
+      {
+        "name": "man-near.glb",
+        "bytes": 2702824,
+        "sha256": "5e017a39b5a30d2ecfe0b007e52088b3dde01e9569b0bff69de620db7577a3a8"
+      },
+      {
+        "name": "penumbra.js",
+        "bytes": 3300,
+        "sha256": "31b65752cd642f6d88233b2825c13c91c1e12a0e955ec84144e1bb0ef639ceb8"
+      },
+      {
+        "name": "scientist-mid.bin.gz",
+        "bytes": 194319,
+        "sha256": "ddd669d99c0b70f228a59a54593c6a162b72d35005bbe314309b7daf8f88c659"
+      },
+      {
+        "name": "scientist-near.glb",
+        "bytes": 2650244,
+        "sha256": "385feebf56c8ca411c7418dffc0640adc29fc2670da95a61e292dc0d66fd38b5"
+      },
+      {
+        "name": "SkeletonUtils.js",
+        "bytes": 11062,
+        "sha256": "0761b1e003917b215d25dd81439d854b36034b5a57ce84c2cfe3b02428d7b253"
+      },
+      {
+        "name": "teacher-mid.bin.gz",
+        "bytes": 205722,
+        "sha256": "700e5320e95ea95990c833bdf39f95c70264742bfd856dbf453567cc044f666f"
+      },
+      {
+        "name": "teacher-near.glb",
+        "bytes": 3017684,
+        "sha256": "1f872adcac36540997fb4d080ad10039b4f73f01a2726fdf9ec532df4c766258"
+      },
+      {
+        "name": "teen-character-mid.bin.gz",
+        "bytes": 177875,
+        "sha256": "c5da27e364651e42edcf50c1c8cb62f0d6e582ae6f69c35b7f64723f4f9449c9"
+      },
+      {
+        "name": "teen-character-near.glb",
+        "bytes": 2777668,
+        "sha256": "8693c72f744bc0a07428f1a0f5756dc9e852bdad742169c6657a70e6c58f7092"
+      },
+      {
+        "name": "teen-girl-mid.bin.gz",
+        "bytes": 171633,
+        "sha256": "afa7c6be031e09d9fe8943f2398db4a3bcc4926594a638c84dfda94f0cb3de97"
+      },
+      {
+        "name": "teen-girl-near.glb",
+        "bytes": 2610464,
+        "sha256": "386a15b8a8eb1ba9be6ea01a07504bc5497afac0705c90ae2557b8a8010b7a5e"
+      },
+      {
+        "name": "wardrobe.js",
+        "bytes": 3991,
+        "sha256": "119ff80fd03cf1289256db7cb1b36dfc82ede4a1bcf8b418cfb023f56df8253c"
+      },
+      {
+        "name": "woman-in-sweater-mid.bin.gz",
+        "bytes": 219453,
+        "sha256": "58e8afb14891c8ed44de4c59e9f2acef3d3dfd9f4f3d41bf0e320bef76764d06"
+      },
+      {
+        "name": "woman-in-sweater-near.glb",
+        "bytes": 3537156,
+        "sha256": "ef4ac04784bbe943fcb5f2627ab92cc30bf5da3b86aa540162ac87d392e4b819"
+      },
+      {
+        "name": "woman-mid.bin.gz",
+        "bytes": 212194,
+        "sha256": "1d39e25203ab8ce2bdfc74747169187b986d634f513e598d15ca99a0033c9ed1"
+      },
+      {
+        "name": "woman-near.glb",
+        "bytes": 2823004,
+        "sha256": "49e926ed78563d05386ff4e84eeae01e33686c13815eb9a191be8928812593d6"
+      }
+    ],
+    "totalBytes": 43317729
+  }
+}

@@ -1,0 +1,13 @@
+__pycache__/
+*.py[cod]
+.venv/
+应用/Runtime/
+启动沙盘.exe
+.env*
+*.log
+*.zip
+*.tmp
+*.user
+*.pdb
+.DS_Store
+Thumbs.db

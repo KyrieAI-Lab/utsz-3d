@@ -1,0 +1,6 @@
+* -text
+*.md text eol=lf
+*.py text eol=lf
+*.js text eol=lf
+*.c text eol=lf
+*.cs text eol=crlf

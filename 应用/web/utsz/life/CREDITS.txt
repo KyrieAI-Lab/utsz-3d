@@ -1,0 +1,32 @@
+Campus life · 深圳大学城步行、骑行与运动角色
+
+通用虚拟人物和基础步行、跑步骨骼动画来自 Grab3D。所有下列原始 GLB 的
+Armature.extras.license 均为 CC0-1.0，模型页面同样标注 CC0。项目中使用本地
+*-near.glb 和 *-mid.bin.gz。保留原有骨骼、贴图与源文件署名信息，合并顶点以降低面数，另行实现
+服装配色、骑行姿态、站姿、动态投影和校园路径。人物为演示角色。
+
+CC0 1.0 Universal
+https://creativecommons.org/publicdomain/zero/1.0/
+
+https://grab3d.com/models/characters/business-woman/
+https://grab3d.com/models/characters/businessman/
+https://grab3d.com/models/characters/chef-woman/
+https://grab3d.com/models/characters/female-athlete/
+https://grab3d.com/models/characters/guitarist/
+https://grab3d.com/models/characters/hiker/
+https://grab3d.com/models/characters/hoodie-teen/
+https://grab3d.com/models/characters/man-in-t-shirt/
+https://grab3d.com/models/characters/man/
+https://grab3d.com/models/characters/scientist/
+https://grab3d.com/models/characters/teacher/
+https://grab3d.com/models/characters/teen-character/
+https://grab3d.com/models/characters/teen-girl/
+https://grab3d.com/models/characters/woman-in-sweater/
+https://grab3d.com/models/characters/woman/
+
+GLTFLoader.js, BufferGeometryUtils.js and SkeletonUtils.js are from Three.js.
+MIT license. See ../vendor/LICENSE.
+
+Road guides are derived from the campus film's profiled roads.
+© OpenStreetMap contributors, ODbL 1.0.
+https://www.openstreetmap.org/copyright
